@@ -1,0 +1,179 @@
+[versions]
+android-gradle-plugin = "8.13.0"
+kotlin = "2.2.20"
+kotlin-ksp = "2.3.4"
+hilt-plugin = "2.58"
+secrets-gradle-plugin = "2.0.1"
+junit5-pluing = "1.14.0.0"
+
+#UI
+appcompat = "1.7.1"
+core-ktx = "1.17.0"
+constraintlayout = "2.1.4"
+lifecycle-runtime-ktx = "2.10.0"
+splash-screen = "1.2.0"
+material-icons-extended = "1.7.8"
+
+# Compose
+compose-bom = "2026.05.01"
+compose-activity = "1.13.0"
+compose-runtime = "2.10.0"
+compose-navigation = "2.9.8"
+
+# DI
+hilt = "2.58"
+hilt-navigation-compose = "1.3.0"
+
+# Storage
+room-db = "2.8.4"
+
+# Kotlin Serialization
+kotlinx-serialization-json = "1.11.0"
+
+# Network
+retrofit = "3.0.0"
+okhttp-logging-interceptor = "5.4.0"
+
+#Utils
+pluto = "3.0.1"
+timber = "5.0.1"
+
+# Linting
+ktlint = "12.1.1"
+detekt = "1.23.6"
+
+# Testing
+junit5 = "6.0.1"
+mockk = "1.14.7"
+truth = "1.4.5"
+turbine = "1.2.1"
+coroutines-test = "1.10.2"
+konsist = "0.17.3"
+
+[libraries]
+# Plugins
+android-gradle-plugin = { group = "com.android.tools.build", name = "gradle", version.ref = "android-gradle-plugin" }
+kotlin-gradle-plugin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-plugin", version.ref = "kotlin" }
+compose-plugin = { group = "org.jetbrains.kotlin", name = "compose-compiler-gradle-plugin", version.ref = "kotlin" }
+ktlint-gradle = { group = "org.jlleitschuh.gradle", name = "ktlint-gradle", version.ref = "ktlint" }
+detekt-gradle = { group = "io.gitlab.arturbosch.detekt", name = "detekt-gradle-plugin", version.ref = "detekt" }
+
+# UI
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "core-ktx" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycle-runtime-ktx" }
+splash-screen = { group = "androidx.core", name = "core-splashscreen", version.ref = "splash-screen" }
+material-icons-extended = { module = "androidx.compose.material:material-icons-extended", version.ref = "material-icons-extended" }
+
+## Compose
+compose-activity = { group = "androidx.activity", name = "activity-compose", version.ref = "compose-activity" }
+compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "compose-bom" }
+compose-ui = { group = "androidx.compose.ui", name = "ui" }
+compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+compose-runtime = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "compose-runtime" }
+compose-navigation = { group = "androidx.navigation", name = "navigation-compose", version.ref = "compose-navigation" }
+
+# DI
+hilt = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt" }
+hilt-ksp = { group = "com.google.dagger", name = "hilt-android-compiler", version.ref = "hilt" }
+hilt-navigation-compose = { module = "androidx.hilt:hilt-navigation-compose", version.ref = "hilt-navigation-compose" }
+
+# Storage
+room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room-db" }
+room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room-db" }
+room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room-db" }
+
+# Kotlin Serialization
+kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinx-serialization-json" }
+
+# Network
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+retrofit-converter-gson = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref = "retrofit" }
+okhttp-logging-interceptor = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttp-logging-interceptor" }
+
+# Utils
+timber = { group = "com.jakewharton.timber", name = "timber", version.ref = "timber" }
+
+## Pluto
+pluto-debug = { group = "com.androidpluto", name = "pluto", version.ref = "pluto" }
+pluto-release = { group = "com.androidpluto", name = "pluto-no-op", version.ref = "pluto" }
+## Pluto Network
+pluto-network-debug = { group = "com.androidpluto.plugins", name = "network", version.ref = "pluto" }
+pluto-network-release = { group = "com.androidpluto.plugins", name = "network-no-op", version.ref = "pluto" }
+## Pluto Logger
+pluto-logger-debug = { group = "com.androidpluto.plugins", name = "logger", version.ref = "pluto" }
+pluto-logger-release = { group = "com.androidpluto.plugins", name = "logger-no-op", version.ref = "pluto" }
+## Pluto database
+pluto-room-debug = { group = "com.androidpluto.plugins", name = "rooms-db", version.ref = "pluto" }
+pluto-room-release = { group = "com.androidpluto.plugins", name = "rooms-db-no-op", version.ref = "pluto" }
+
+# Testing
+## Unit
+junit5 = { group = "org.junit.jupiter", name = "junit-jupiter", version.ref = "junit5" }
+junit5-launcher = { group = "org.junit.platform", name = "junit-platform-launcher", version.ref = "junit5" }
+mockk = { group = "io.mockk", name = "mockk", version.ref = "mockk" }
+truth = { group = "com.google.truth", name = "truth", version.ref = "truth" }
+turbine = { group = "app.cash.turbine", name = "turbine", version.ref = "turbine" }
+coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "coroutines-test" }
+konsist = { group = "com.lemonappdev", name = "konsist", version.ref = "konsist" }
+
+[bundles]
+androidx = [
+    "appcompat",
+    "core-ktx",
+    "lifecycle-runtime-ktx",
+]
+compose = [
+    "compose-activity",
+    "compose-ui",
+    "compose-material3",
+    "compose-runtime",
+    "compose-ui-graphics",
+    "compose-ui-tooling-preview",
+]
+retrofit = [
+    "retrofit",
+    "retrofit-converter-gson",
+    "okhttp-logging-interceptor"
+]
+storage-room = [
+    "room-runtime",
+    "room-ktx",
+]
+pluto-debug = [
+    "pluto-debug",
+    "pluto-network-debug",
+    "pluto-logger-debug",
+    "pluto-room-debug"
+]
+pluto-release = [
+    "pluto-release",
+    "pluto-network-release",
+    "pluto-logger-release",
+    "pluto-room-release"
+]
+testing-unit = [
+    "junit5",
+    "mockk",
+    "truth",
+    "turbine",
+    "coroutines-test",
+]
+
+[plugins]
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+kotlin-ksp = { id = "com.google.devtools.ksp", version.ref = "kotlin-ksp" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt-plugin" }
+android-secrets = { id = "com.google.android.libraries.mapsplatform.secrets-gradle-plugin", version.ref = "secrets-gradle-plugin" }
+junit5-pluing = { id = "de.mannodermaus.android-junit5", version.ref = "junit5-pluing" }
+
+#Custom Plugins
+dge-android-application = { id = "dge.android.application", version = "unspecified" }
+dge-android-library = { id = "dge.android.library", version = "unspecified" }
+dge-compose = { id = "dge.compose", version = "unspecified" }
+dge-linting = { id = "dge.linting", version = "unspecified" }
+dge-testing-unit = { id = "dge.testing.unit", version = "unspecified" }

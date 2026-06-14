@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">University App - Youssef Essam</string>
+
+    <!-- Common -->
+    <string name="error_general_message">Something went wrong</string>
+    <string name="common_retry_button">Retry</string>
+
+    <!-- Universities List Screen -->
+    <string name="universities_list_no_universities_found_label">No universities found</string>
+
+    <!-- University Details Screen -->
+    <string name="university_details_screen_title_label">Details</string>
+    <string name="university_details_country_label">Country</string>
+    <string name="university_details_state_province_label">State / Province</string>
+    <string name="university_details_domain_label">Domain</string>
+    <string name="university_details_website_label">Website</string>
+    <string name="university_details_refresh_button">Refresh</string>
+</resources>

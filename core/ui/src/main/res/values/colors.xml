@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Color -->
+    <color name="primary">#FF5AC1A3</color>
+
+    <!-- Content Color -->
+    <color name="black_100">#FF111111</color>
+    <color name="black_80">#FF191C32</color>
+
+    <!-- Secondary Color -->
+    <color name="secondary">#FFF3734A</color>
+
+    <!-- Base Color -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background">@color/white</color>
+    <color name="background_invert">@color/black</color>
+    <color name="surface">#FFF5F7FA</color>
+    <color name="transparent">#00000000</color>
+</resources>

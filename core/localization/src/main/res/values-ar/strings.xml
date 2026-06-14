@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تطبيق الجامعات - يوسف عصام</string>
+
+    <!-- Common -->
+    <string name="error_general_message">حدث خطأ ما</string>
+    <string name="common_retry_button">إعادة المحاولة</string>
+
+    <!-- Universities List Screen -->
+    <string name="universities_list_no_universities_found_label">لم يتم العثور على جامعات</string>
+
+    <!-- University Details Screen -->
+    <string name="university_details_screen_title_label">التفاصيل</string>
+    <string name="university_details_country_label">الدولة</string>
+    <string name="university_details_state_province_label">الولاية / المقاطعة</string>
+    <string name="university_details_domain_label">النطاق</string>
+    <string name="university_details_website_label">الموقع الإلكتروني</string>
+    <string name="university_details_refresh_button">تحديث</string>
+</resources>
